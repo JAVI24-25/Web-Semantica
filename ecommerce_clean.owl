@@ -1,0 +1,210 @@
+<?xml version="1.0"?>
+<rdf:RDF xmlns="http://www.semanticweb.org/ecommerce/ontologies/2026/ecommerce#"
+     xml:base="http://www.semanticweb.org/ecommerce/ontologies/2026/ecommerce"
+     xmlns:rdf="http://www.w3.org/1999/02/22-rdf-syntax-ns#"
+     xmlns:owl="http://www.w3.org/2002/07/owl#"
+     xmlns:xsd="http://www.w3.org/2001/XMLSchema#"
+     xmlns:rdfs="http://www.w3.org/2000/01/rdf-schema#">
+
+    <owl:Ontology rdf:about="http://www.semanticweb.org/ecommerce/ontologies/2026/ecommerce"/>
+    
+    <!-- CLASES -->
+    <owl:Class rdf:about="#Producto"/>
+    <owl:Class rdf:about="#Tienda"/>
+    <owl:Class rdf:about="#Categoria"/>
+    <owl:Class rdf:about="#Pedido"/>
+    <owl:Class rdf:about="#Cliente"/>
+    <owl:Class rdf:about="#ClienteRegistrado"/>
+    <owl:Class rdf:about="#ClienteInvitado"/>
+    <owl:Class rdf:about="#Inventario"/>
+    <owl:Class rdf:about="#Oferta"/>
+    <owl:Class rdf:about="#Opinion"/>
+    <owl:Class rdf:about="#Direccion"/>
+
+    <!-- ========== PRODUCTOS ========== -->
+    <owl:NamedIndividual rdf:about="#Producto_iPhone15">
+        <rdf:type rdf:resource="#Producto"/>
+        <nombreProducto rdf:datatype="http://www.w3.org/2001/XMLSchema#string">iPhone 15 Pro Max</nombreProducto>
+        <precio rdf:datatype="http://www.w3.org/2001/XMLSchema#float">1200.0</precio>
+        <marca rdf:datatype="http://www.w3.org/2001/XMLSchema#string">Apple</marca>
+    </owl:NamedIndividual>
+
+    <owl:NamedIndividual rdf:about="#Producto_SamsungGalaxy">
+        <rdf:type rdf:resource="#Producto"/>
+        <nombreProducto rdf:datatype="http://www.w3.org/2001/XMLSchema#string">Samsung Galaxy S24 Ultra</nombreProducto>
+        <precio rdf:datatype="http://www.w3.org/2001/XMLSchema#float">1100.0</precio>
+        <marca rdf:datatype="http://www.w3.org/2001/XMLSchema#string">Samsung</marca>
+    </owl:NamedIndividual>
+
+    <owl:NamedIndividual rdf:about="#Producto_LaptopDell">
+        <rdf:type rdf:resource="#Producto"/>
+        <nombreProducto rdf:datatype="http://www.w3.org/2001/XMLSchema#string">Dell XPS 13</nombreProducto>
+        <precio rdf:datatype="http://www.w3.org/2001/XMLSchema#float">1450.0</precio>
+        <marca rdf:datatype="http://www.w3.org/2001/XMLSchema#string">Dell</marca>
+    </owl:NamedIndividual>
+
+    <owl:NamedIndividual rdf:about="#Producto_MouseLogitech">
+        <rdf:type rdf:resource="#Producto"/>
+        <nombreProducto rdf:datatype="http://www.w3.org/2001/XMLSchema#string">Logitech MX Master 3</nombreProducto>
+        <precio rdf:datatype="http://www.w3.org/2001/XMLSchema#float">99.99</precio>
+        <marca rdf:datatype="http://www.w3.org/2001/XMLSchema#string">Logitech</marca>
+    </owl:NamedIndividual>
+
+    <owl:NamedIndividual rdf:about="#Producto_MonitorLG">
+        <rdf:type rdf:resource="#Producto"/>
+        <nombreProducto rdf:datatype="http://www.w3.org/2001/XMLSchema#string">LG UltraGear 27"</nombreProducto>
+        <precio rdf:datatype="http://www.w3.org/2001/XMLSchema#float">450.0</precio>
+        <marca rdf:datatype="http://www.w3.org/2001/XMLSchema#string">LG</marca>
+    </owl:NamedIndividual>
+
+    <owl:NamedIndividual rdf:about="#Producto_TenisNike">
+        <rdf:type rdf:resource="#Producto"/>
+        <nombreProducto rdf:datatype="http://www.w3.org/2001/XMLSchema#string">Nike Air Max 2024</nombreProducto>
+        <precio rdf:datatype="http://www.w3.org/2001/XMLSchema#float">180.0</precio>
+        <marca rdf:datatype="http://www.w3.org/2001/XMLSchema#string">Nike</marca>
+    </owl:NamedIndividual>
+
+    <owl:NamedIndividual rdf:about="#Producto_LibroJava">
+        <rdf:type rdf:resource="#Producto"/>
+        <nombreProducto rdf:datatype="http://www.w3.org/2001/XMLSchema#string">Java: The Complete Reference</nombreProducto>
+        <precio rdf:datatype="http://www.w3.org/2001/XMLSchema#float">45.0</precio>
+        <marca rdf:datatype="http://www.w3.org/2001/XMLSchema#string">McGraw Hill</marca>
+    </owl:NamedIndividual>
+
+    <owl:NamedIndividual rdf:about="#Producto_AudifonosSony">
+        <rdf:type rdf:resource="#Producto"/>
+        <nombreProducto rdf:datatype="http://www.w3.org/2001/XMLSchema#string">Sony WH-1000XM5</nombreProducto>
+        <precio rdf:datatype="http://www.w3.org/2001/XMLSchema#float">350.0</precio>
+        <marca rdf:datatype="http://www.w3.org/2001/XMLSchema#string">Sony</marca>
+    </owl:NamedIndividual>
+
+    <owl:NamedIndividual rdf:about="#Producto_TecladoLogitech">
+        <rdf:type rdf:resource="#Producto"/>
+        <nombreProducto rdf:datatype="http://www.w3.org/2001/XMLSchema#string">Logitech MX Keys</nombreProducto>
+        <precio rdf:datatype="http://www.w3.org/2001/XMLSchema#float">120.0</precio>
+        <marca rdf:datatype="http://www.w3.org/2001/XMLSchema#string">Logitech</marca>
+    </owl:NamedIndividual>
+
+    <!-- ========== TIENDAS ========== -->
+    <owl:NamedIndividual rdf:about="#Tienda_TechStore">
+        <rdf:type rdf:resource="#Tienda"/>
+        <nombreTienda rdf:datatype="http://www.w3.org/2001/XMLSchema#string">Tech Store Bolivia</nombreTienda>
+        <ubicacionTienda rdf:datatype="http://www.w3.org/2001/XMLSchema#string">Santa Cruz</ubicacionTienda>
+        <vendeProducto rdf:resource="#Producto_iPhone15"/>
+        <vendeProducto rdf:resource="#Producto_LaptopDell"/>
+        <vendeProducto rdf:resource="#Producto_MouseLogitech"/>
+        <vendeProducto rdf:resource="#Producto_MonitorLG"/>
+        <vendeProducto rdf:resource="#Producto_AudifonosSony"/>
+    </owl:NamedIndividual>
+
+    <owl:NamedIndividual rdf:about="#Tienda_PhoneShop">
+        <rdf:type rdf:resource="#Tienda"/>
+        <nombreTienda rdf:datatype="http://www.w3.org/2001/XMLSchema#string">Phone Shop</nombreTienda>
+        <ubicacionTienda rdf:datatype="http://www.w3.org/2001/XMLSchema#string">La Paz</ubicacionTienda>
+        <vendeProducto rdf:resource="#Producto_iPhone15"/>
+        <vendeProducto rdf:resource="#Producto_SamsungGalaxy"/>
+    </owl:NamedIndividual>
+
+    <owl:NamedIndividual rdf:about="#Tienda_ComputacionTotal">
+        <rdf:type rdf:resource="#Tienda"/>
+        <nombreTienda rdf:datatype="http://www.w3.org/2001/XMLSchema#string">Computación Total</nombreTienda>
+        <ubicacionTienda rdf:datatype="http://www.w3.org/2001/XMLSchema#string">Cochabamba</ubicacionTienda>
+        <vendeProducto rdf:resource="#Producto_LaptopDell"/>
+        <vendeProducto rdf:resource="#Producto_TecladoLogitech"/>
+    </owl:NamedIndividual>
+
+    <owl:NamedIndividual rdf:about="#Tienda_SportsWorld">
+        <rdf:type rdf:resource="#Tienda"/>
+        <nombreTienda rdf:datatype="http://www.w3.org/2001/XMLSchema#string">Sports World</nombreTienda>
+        <ubicacionTienda rdf:datatype="http://www.w3.org/2001/XMLSchema#string">Cochabamba</ubicacionTienda>
+        <vendeProducto rdf:resource="#Producto_TenisNike"/>
+    </owl:NamedIndividual>
+
+    <owl:NamedIndividual rdf:about="#Tienda_BookStore">
+        <rdf:type rdf:resource="#Tienda"/>
+        <nombreTienda rdf:datatype="http://www.w3.org/2001/XMLSchema#string">Book Store</nombreTienda>
+        <ubicacionTienda rdf:datatype="http://www.w3.org/2001/XMLSchema#string">Sucre</ubicacionTienda>
+        <vendeProducto rdf:resource="#Producto_LibroJava"/>
+    </owl:NamedIndividual>
+
+    <!-- ========== INVENTARIOS (STOCK) ========== -->
+    <owl:NamedIndividual rdf:about="#Inventario_TechStore_1">
+        <rdf:type rdf:resource="#Inventario"/>
+        <contieneProducto rdf:resource="#Producto_iPhone15"/>
+        <cantidadDisponible rdf:datatype="http://www.w3.org/2001/XMLSchema#int">50</cantidadDisponible>
+    </owl:NamedIndividual>
+
+    <owl:NamedIndividual rdf:about="#Inventario_PhoneShop_1">
+        <rdf:type rdf:resource="#Inventario"/>
+        <contieneProducto rdf:resource="#Producto_iPhone15"/>
+        <cantidadDisponible rdf:datatype="http://www.w3.org/2001/XMLSchema#int">30</cantidadDisponible>
+    </owl:NamedIndividual>
+
+    <owl:NamedIndividual rdf:about="#Inventario_TechStore_Mouse">
+        <rdf:type rdf:resource="#Inventario"/>
+        <contieneProducto rdf:resource="#Producto_MouseLogitech"/>
+        <cantidadDisponible rdf:datatype="http://www.w3.org/2001/XMLSchema#int">100</cantidadDisponible>
+    </owl:NamedIndividual>
+
+    <owl:NamedIndividual rdf:about="#Inventario_PhoneShop_Samsung">
+        <rdf:type rdf:resource="#Inventario"/>
+        <contieneProducto rdf:resource="#Producto_SamsungGalaxy"/>
+        <cantidadDisponible rdf:datatype="http://www.w3.org/2001/XMLSchema#int">40</cantidadDisponible>
+    </owl:NamedIndividual>
+
+    <owl:NamedIndividual rdf:about="#Inventario_ComputacionTotal_Laptop">
+        <rdf:type rdf:resource="#Inventario"/>
+        <contieneProducto rdf:resource="#Producto_LaptopDell"/>
+        <cantidadDisponible rdf:datatype="http://www.w3.org/2001/XMLSchema#int">25</cantidadDisponible>
+    </owl:NamedIndividual>
+
+    <owl:NamedIndividual rdf:about="#Inventario_SportsWorld">
+        <rdf:type rdf:resource="#Inventario"/>
+        <contieneProducto rdf:resource="#Producto_TenisNike"/>
+        <cantidadDisponible rdf:datatype="http://www.w3.org/2001/XMLSchema#int">60</cantidadDisponible>
+    </owl:NamedIndividual>
+
+    <owl:NamedIndividual rdf:about="#Inventario_BookStore">
+        <rdf:type rdf:resource="#Inventario"/>
+        <contieneProducto rdf:resource="#Producto_LibroJava"/>
+        <cantidadDisponible rdf:datatype="http://www.w3.org/2001/XMLSchema#int">80</cantidadDisponible>
+    </owl:NamedIndividual>
+
+    <!-- ========== CLIENTES REGISTRADOS ========== -->
+    <owl:NamedIndividual rdf:about="#Cliente_JuanPerez">
+        <rdf:type rdf:resource="#ClienteRegistrado"/>
+        <nombreCliente rdf:datatype="http://www.w3.org/2001/XMLSchema#string">Juan Pérez</nombreCliente>
+        <emailCliente rdf:datatype="http://www.w3.org/2001/XMLSchema#string">juan@mail.com</emailCliente>
+        <puntosAcumulados rdf:datatype="http://www.w3.org/2001/XMLSchema#int">150</puntosAcumulados>
+    </owl:NamedIndividual>
+
+    <owl:NamedIndividual rdf:about="#Cliente_MariaGomez">
+        <rdf:type rdf:resource="#ClienteRegistrado"/>
+        <nombreCliente rdf:datatype="http://www.w3.org/2001/XMLSchema#string">María Gómez</nombreCliente>
+        <emailCliente rdf:datatype="http://www.w3.org/2001/XMLSchema#string">maria@mail.com</emailCliente>
+        <puntosAcumulados rdf:datatype="http://www.w3.org/2001/XMLSchema#int">230</puntosAcumulados>
+    </owl:NamedIndividual>
+
+    <owl:NamedIndividual rdf:about="#Cliente_LuisRamirez">
+        <rdf:type rdf:resource="#ClienteRegistrado"/>
+        <nombreCliente rdf:datatype="http://www.w3.org/2001/XMLSchema#string">Luis Ramírez</nombreCliente>
+        <emailCliente rdf:datatype="http://www.w3.org/2001/XMLSchema#string">luis@mail.com</emailCliente>
+        <puntosAcumulados rdf:datatype="http://www.w3.org/2001/XMLSchema#int">320</puntosAcumulados>
+    </owl:NamedIndividual>
+
+    <!-- ========== PEDIDOS ========== -->
+    <owl:NamedIndividual rdf:about="#Pedido_001">
+        <rdf:type rdf:resource="#Pedido"/>
+        <estadoPedido rdf:datatype="http://www.w3.org/2001/XMLSchema#string">PedidoEnviado</estadoPedido>
+        <totalPedido rdf:datatype="http://www.w3.org/2001/XMLSchema#float">1549.99</totalPedido>
+        <realizadoPor rdf:resource="#Cliente_JuanPerez"/>
+    </owl:NamedIndividual>
+
+    <owl:NamedIndividual rdf:about="#Pedido_005">
+        <rdf:type rdf:resource="#Pedido"/>
+        <estadoPedido rdf:datatype="http://www.w3.org/2001/XMLSchema#string">PedidoPendiente</estadoPedido>
+        <totalPedido rdf:datatype="http://www.w3.org/2001/XMLSchema#float">3800.0</totalPedido>
+        <realizadoPor rdf:resource="#Cliente_MariaGomez"/>
+    </owl:NamedIndividual>
+
+</rdf:RDF>
